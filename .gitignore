@@ -19,3 +19,8 @@ config.json
 Thumbs.db
 .vscode/
 .idea/
+
+# music-api runtime
+!.env.example
+api/data/
+api/library/

@@ -93,7 +93,7 @@ music --repl             # 传统命令行交互模式
 ```text
 music-tui/
 ├── src/music_tui/     # 全屏 TUI 客户端与内嵌 miniaudio + FFT 播放引擎
-├── api/               # 配套 music-api 服务端目录（预留，含接口契约说明）
+├── api/               # 配套 music-api 服务端（搜歌/流/歌词/下载，Docker 部署见 api/README.md）
 ├── assets/demo.gif    # 终端界面与实时频谱演示动图
 ├── pyproject.toml     # Python 打包配置
 ├── install.sh         # 本地一键安装脚本
