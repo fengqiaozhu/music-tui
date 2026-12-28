@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# Secrets & local config
+.env
+.env.*
+config.json
+!config.example.json
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
